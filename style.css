@@ -433,11 +433,11 @@ footer{padding:44px 0 32px;border-top:1px solid var(--line);background:var(--bg)
   /* Ouverture : photo recadrée sur les visages en haut, texte et boutons empilés dessous */
   .hero{flex-direction:column;align-items:stretch;min-height:0;padding-top:var(--header-h);}
   .hero::before{display:none;}
-  .hero-media{position:relative;order:-1;width:100%;height:clamp(230px,34svh,330px);}
+  .hero-media{position:relative;order:-1;width:100%;height:min(92vw,520px);}
   .hero-media img{
-    object-position:50% 16%;
-    -webkit-mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
-    mask-image:linear-gradient(to bottom,#000 55%,transparent 100%);
+    object-position:50% 32%; /* têtes entières : cheveux et menton visibles */
+    -webkit-mask-image:linear-gradient(to bottom,#000 74%,transparent 100%);
+    mask-image:linear-gradient(to bottom,#000 74%,transparent 100%);
   }
   .hero-media::after{display:none;}
   .hero-inner{padding:0 20px 44px;margin-top:-20px;}
